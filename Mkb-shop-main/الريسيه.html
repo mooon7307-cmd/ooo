@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>منتجاتنا - متجرnajm </title>
+
+  <!-- ربط Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(to right, #cc0000, #ff3333);
+      direction: rtl;
+      color: #333;
+    }
+
+    header {
+      background-color: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .back-btn {
+      position: absolute;
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 9px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #c2185b;
+    }
+
+    .products-container {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 12px;
+      padding: 10px;
+      scroll-behavior: smooth;
+      background-color: #fff0f5;
+      border-radius: 12px;
+    }
+
+    .product-card {
+      min-width: 160px;
+      height: 350px;
+      flex-shrink: 0;
+      background-color: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(233, 30, 99, 0.3);
+      padding: 10px;
+      text-align: center;
+      font-size: 16px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(233, 30, 99, 0.6);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      margin-bottom: 8px;
+      border-radius: 8px;
+    }
+
+    .product-info {
+      padding: 0 5px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex-grow: 1;
+      justify-content: center;
+    }
+
+    .product-name {
+      font-size: 18px;
+      font-weight: bold;
+      color: #b31254;
+    }
+
+    .product-price {
+      color: #e91e63;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .add-to-cart-btn {
+      margin-top: 10px;
+      width: 100%;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      padding: 10px 0;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      transition: background-color 0.3s ease;
+      text-decoration: none;
+    }
+
+    .add-to-cart-btn:hover {
+      background-color: #c2185b;
+    }
+
+    .add-to-cart-btn i {
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>منتجاتنا</h1>
+    <a href="الريسيه.html" class="back-btn">العودة للرئيسية</a>
+  </header>
+
+  <div class="products-container">
+
+    <div class="product-card">
+      <img src="c0fb5279-8914-4b98-9a75-72571abf299b.jpeg" alt="تيشرت بسكوته ساده" />
+      <div class="product-info">
+        <div class="product-name">تيشرت بسكوته ساده</div>
+        <div class="product-price">200 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="a4ab9824-6319-417e-b08a-a1d68ab96da2.jpeg" alt="تيشرت بوليفارد" />
+      <div class="product-info">
+        <div class="product-name">تيشرت بوليفارد</div>
+        <div class="product-price">275 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="96b28350-2af9-4283-b598-b1fd85955bde.jpeg" alt="تيشرت بوليفارد" />
+      <div class="product-info">
+        <div class="product-name">تيشرت بوليفارد</div>
+        <div class="product-price">275 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="330f3e2f-91c2-40aa-a9b4-d20a5fc11d59.jpeg" alt="تيشرت بسكوته ساده" />
+      <div class="product-info">
+        <div class="product-name">تيشرت بسكوته ساده</div>
+        <div class="product-price">200 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="72adae4b-d20d-4786-8c23-efea6f63147e.jpeg" alt="تيشرت برق اسود" />
+      <div class="product-info">
+        <div class="product-name">تيشرت برق اسود</div>
+        <div class="product-price">300 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="1526630e-7f14-4b11-bef5-66ffede2aac2.jpeg" alt="تيشرت بوليفارد" />
+      <div class="product-info">
+        <div class="product-name">تيشرت بوليفارد</div>
+        <div class="product-price">275 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="3833312f-9a19-40f1-add1-053afc5b646f.jpeg" alt="تيشرت برق ابيض" />
+      <div class="product-info">
+        <div class="product-name">تيشرت برق ابيض</div>
+        <div class="product-price">300 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="2b115a2e-598e-43c2-817f-d93e279213c4.jpeg" alt="تيشرت بوليفارد" />
+      <div class="product-info">
+        <div class="product-name">تيشرت بوليفارد</div>
+        <div class="product-price">275 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+    <div class="product-card">
+      <img src="9fa42758-41f3-4bbd-bf07-c9c4c732f213.jpeg" alt="تيشرت بوليفارد" />
+      <div class="product-info">
+        <div class="product-name">تيشرت بوليفارد</div>
+        <div class="product-price">275 جنيه</div>
+      </div>
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSevQtNNRiDLuRaZRLRW3edHv9FscbsL16GIQ1Q51-cpNiCpgw/viewform?usp=header"
+        target="_blank"
+        class="add-to-cart-btn"
+        rel="noopener"
+      >
+        <i class="fas fa-shopping-cart"></i> أضف إلى السلة
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>
